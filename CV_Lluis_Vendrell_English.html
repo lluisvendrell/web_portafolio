@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CV - Lluís Vendrell</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background-color: #f5f7fb;
+      color: #222;
+    }
+    .page {
+      max-width: 900px;
+      margin: 32px auto;
+      background: #ffffff;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+      padding: 32px 40px;
+      box-sizing: border-box;
+    }
+    h1, h2, h3 {
+      margin: 0;
+      font-weight: 600;
+      color: #12355b;
+    }
+    h1 {
+      font-size: 28px;
+      letter-spacing: 0.5px;
+    }
+    h2 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      border-bottom: 2px solid #e0e4ec;
+      padding-bottom: 4px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      border-bottom: 2px solid #e0e4ec;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+    .header-left {
+      flex: 2;
+    }
+    .header-right {
+      flex: 1.4;
+      font-size: 13px;
+      text-align: right;
+      color: #444;
+    }
+    .headline {
+      font-size: 14px;
+      color: #345c85;
+      margin-top: 6px;
+    }
+    .location {
+      font-size: 13px;
+      margin-top: 4px;
+      color: #555;
+    }
+    .contact a {
+      color: #345c85;
+      text-decoration: none;
+    }
+    .contact a:hover {
+      text-decoration: underline;
+    }
+    .section {
+      margin-bottom: 18px;
+    }
+    .summary-box {
+      background: #f0f4ff;
+      border-left: 4px solid #345c85;
+      padding: 10px 12px;
+      font-size: 13px;
+      line-height: 1.4;
+      margin-top: 8px;
+    }
+    .two-columns {
+      display: flex;
+      gap: 32px;
+    }
+    .col-left {
+      flex: 2;
+    }
+    .col-right {
+      flex: 1.3;
+    }
+    .item {
+      margin-bottom: 12px;
+      font-size: 13px;
+    }
+    .item-title {
+      font-weight: 600;
+      color: #12355b;
+    }
+    .item-entity {
+      font-weight: 500;
+      color: #333;
+    }
+    .item-dates, .item-location {
+      font-size: 12px;
+      color: #666;
+    }
+    /* Estilo unificado de bullet points */
+    .list-container {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-top: 6px;
+      font-size: 13px;
+    }
+    .bullet-item {
+      position: relative;
+      padding-left: 14px;
+      line-height: 1.4;
+    }
+    .bullet-item::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #345c85;
+      font-weight: bold;
+    }
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .page {
+        box-shadow: none;
+        margin: 0;
+        width: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="header">
+      <div class="header-left">
+        <h1>Lluís Vendrell, PhD</h1>
+        <div class="headline">
+          Data Science &amp; Analytics | Machine Learning | Scientific Background | Actively Seeking Job Opportunities
+        </div>
+        <div class="location">
+          Barcelona, Catalonia, Spain
+        </div>
+      </div>
+      <div class="header-right">
+        <div class="contact">
+          <div><strong>Email:</strong> <a href="mailto:lluis.vendrell@gmail.com">lluis.vendrell@gmail.com</a></div>
+          <div><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/lluis-vendrell-miguel">linkedin.com/in/lluis-vendrell-miguel</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Summary</h2>
+      <div class="summary-box">
+        I have a strong scientific background and extensive experience in analytical problem-solving. 
+        I am currently focused on Data Science, Analytics, and Machine Learning, and I am actively seeking job opportunities 
+        where I can apply my skills to drive data-driven solutions and contribute to innovative projects in a business environment. 
+        I also perform and produce stand-up comedy shows in English, an experience that has strengthened my communication, 
+        creativity, leadership, and presentation skills.
+      </div>
+    </div>
+
+    <div class="two-columns">
+      <div class="col-left">
+        <div class="section">
+          <h2>Experience</h2>
+          <div class="item">
+            <div class="item-title">Mathematics Teacher</div>
+            <div class="item-entity">Generalitat de Catalunya</div>
+            <div class="item-dates">November 2018 – July 2025 (6 years 9 months)</div>
+          </div>
+          <div class="item">
+            <div class="item-title">Research Scientist</div>
+            <div class="item-entity">Barcelona Supercomputing Center</div>
+            <div class="item-dates">September 2013 – November 2017 (4 years 3 months)</div>
+          </div>
+          <div class="item">
+            <div class="item-title">Weather Forecaster</div>
+            <div class="item-entity">Servei Meteorològic de Catalunya</div>
+            <div class="item-dates">September 2010 – September 2012 (2 years 1 month)</div>
+          </div>
+          <div class="item">
+            <div class="item-title">Research Scientist</div>
+            <div class="item-entity">Institute of Marine Sciences (ICM-CSIC)</div>
+            <div class="item-dates">February 2011 – October 2011 (8 months)</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Education</h2>
+          <div class="item">
+            <div class="item-title">Master’s in Data Science &amp; Artificial Intelligence</div>
+            <div class="item-entity">Nuclio Digital School</div>
+            <div class="item-dates">September 2025 – March 2026</div>
+          </div>
+          <div class="item">
+            <div class="item-title">Master’s in Teacher Training for Secondary, Upper-Secondary and Vocational Education (Mathematics)</div>
+            <div class="item-entity">UNIR – Universidad Internacional de La Rioja</div>
+            <div class="item-dates">September 2018 – September 2019</div>
+          </div>
+          <div class="item">
+            <div class="item-title">PhD in Environmental Engineering (Atmospheric Sciences and Meteorology)</div>
+            <div class="item-entity">Universitat Politècnica de Catalunya (UPC)</div>
+            <div class="item-dates">September 2013 – November 2017</div>
+          </div>
+          <div class="item">
+            <div class="item-title">Master’s in Meteorology (Atmospheric Sciences and Meteorology)</div>
+            <div class="item-entity">Universitat de Barcelona</div>
+            <div class="item-dates">September 2010 – September 2011</div>
+          </div>
+          <div class="item">
+            <div class="item-title">Bachelor’s Degree in Physics</div>
+            <div class="item-entity">Universitat de Barcelona</div>
+            <div class="item-dates">September 2004 – July 2010</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-right">
+        <div class="section">
+          <h2>Top Skills</h2>
+          <div class="list-container">
+            <div class="bullet-item">End-to-end Machine Learning workflows</div>
+            <div class="bullet-item">Predictive modeling for real-world problems</div>
+            <div class="bullet-item">Data wrangling &amp; visualization</div>
+            <div class="bullet-item">Python (pandas, scikit-learn, PyTorch, Keras)</div>
+            <div class="bullet-item">Technical communication for stakeholders</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Certifications</h2>
+          <div class="list-container">
+            <div class="bullet-item">Deep Learning with PyTorch (IBM, Coursera)</div>
+            <div class="bullet-item">Machine Learning with Python (IBM, Coursera)</div>
+            <div class="bullet-item">Data Analysis with Python (IBM, Coursera)</div>
+            <div class="bullet-item">SQL for Data Science (UC Davis, Coursera)</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Awards &amp; Honors</h2>
+          <div class="list-container">
+            <div class="bullet-item">Best Poster Presentation Award</div>
+            <div class="bullet-item">La Caixa – Severo Ochoa Doctoral Fellowship</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Languages</h2>
+          <div class="list-container">
+            <div class="bullet-item"><strong>English:</strong> Full Professional Proficiency</div>
+            <div class="bullet-item"><strong>Spanish:</strong> Native</div>
+            <div class="bullet-item"><strong>Catalan:</strong> Native</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
